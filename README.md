@@ -49,7 +49,7 @@ Rooms run on the ReBFCM server, so nobody has to host and nothing extra gets dow
 | Space | Jump (hold longer to pop higher) |
 | Double-tap and hold S | Manual |
 | Double-tap and hold W | Nose manual |
-| E / Enter / click | Talk to people |
+| E / Enter / click | Talk/Shop |
 | F11 or Alt+Enter | Fullscreen |
 
 ### Controller
@@ -60,7 +60,7 @@ Rooms run on the ReBFCM server, so nobody has to host and nothing extra gets dow
 | A, B, X (✕, ○, □), bumpers or triggers | Jump (hold longer to pop higher) |
 | Double-tap and hold down | Manual |
 | Double-tap and hold up | Nose manual |
-| Y (△) | Talk to people |
+| Y (△) | Talk/Shop |
 
 ## Credits
 
