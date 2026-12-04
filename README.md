@@ -50,6 +50,7 @@ Rooms run on the ReBFCM server, so nobody has to host and nothing extra gets dow
 | Double-tap and hold S | Manual |
 | Double-tap and hold W | Nose manual |
 | E / Enter / click | Talk/Shop |
+| T | Text Chat |
 | F11 or Alt+Enter | Fullscreen |
 
 ### Controller
