@@ -1,3 +1,7 @@
+// ReBFCM Skate - licensed under the GNU General Public License v3.0 (see LICENSE.txt).
+// The bundled Firefox runtime (assets/firefox.tar.xz) is Mozilla Firefox, licensed under the
+// Mozilla Public License 2.0 (see LICENSE-Firefox.txt).
+
 // No console window in release builds (only has an effect on Windows).
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 //! Self-contained launcher for the archived Shopify BFCM 2026 skate game.

@@ -56,3 +56,9 @@ Rooms run on the ReBFCM server, so nobody has to host and nothing extra gets dow
 ## Disclaimer
 
 ReBFCM Skate is a fan project. It is not made by, affiliated with or endorsed by Shopify. The original game and its art belong to Shopify.
+
+## License
+
+ReBFCM Skate's code is licensed under the [GNU General Public License v3.0](LICENSE.txt).
+
+The bundled Firefox runtime (`assets/firefox.tar.xz`) is Mozilla Firefox 161.0, licensed under the [Mozilla Public License 2.0](LICENSE-Firefox.txt). Its source code is available from Mozilla, see [LICENSE-Firefox.txt](LICENSE-Firefox.txt).

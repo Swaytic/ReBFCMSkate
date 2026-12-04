@@ -1,4 +1,7 @@
 @echo off
+rem ReBFCM Skate - licensed under the GNU General Public License v3.0 (see LICENSE.txt).
+rem The bundled Firefox runtime (assets/firefox.tar.xz) is Mozilla Firefox, licensed under the
+rem Mozilla Public License 2.0 (see LICENSE-Firefox.txt).
 setlocal
 cd /d "%~dp0"
 set "CARGO_TARGET_DIR=%~dp0target"

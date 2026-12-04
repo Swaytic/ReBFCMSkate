@@ -1,3 +1,7 @@
+// ReBFCM Skate - licensed under the GNU General Public License v3.0 (see LICENSE.txt).
+// The bundled Firefox runtime (assets/firefox.tar.xz) is Mozilla Firefox, licensed under the
+// Mozilla Public License 2.0 (see LICENSE-Firefox.txt).
+
 // Builds the game into the exe: unpacks assets/game.tar.xz (the game files, not playable on their
 // own) and embeds every file, plus the trimmed Firefox runtime in assets/firefox.tar.xz.
 use std::{env, fs, path::{Path, PathBuf}};
