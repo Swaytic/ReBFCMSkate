@@ -6,6 +6,10 @@ A rewrite of Shopify's BFCM 2026 Skate game. Same streets, same tricks, now with
 
 ReBFCM Skate turns the BFCM 2026 Skate game into one exe you just double-click. No browser, no install: the game and a tiny built-in Firefox live inside the exe. Skate solo with the AI crew, or jump into a room online.
 
+## Frozen in time
+
+The live BFCM data was frozen on December 2, 2026 to preserve it. The stats show the BFCM 2026 peak minute (Friday November 27, 17:01 UTC) and never change.
+
 ## Features
 
 - 🛹 15 AI skaters riding lines recorded from real players
