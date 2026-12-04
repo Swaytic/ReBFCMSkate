@@ -8,11 +8,11 @@ ReBFCM Skate turns the BFCM 2026 Skate game into one exe you just double-click. 
 
 ## Frozen in time
 
-The live BFCM data was frozen on December 2, 2026 to preserve it. The stats show the BFCM 2026 peak minute (Friday November 27, 17:01 UTC) and never change. The game doesn't track any data anymore.
+The live BFCM data was frozen on December 2, 2026 to preserve it. The stats show the BFCM 2026 peak minute (Friday November 27, 17:01 UTC). The game doesn't track any data anymore.
 
 ## Features
 
-- 🛹 15 AI skaters riding lines recorded from real players
+- 🛹 15 AI skaters skate around the Beach map and the Atlantis park, riding lines recorded from real players
 - 🐠 In the Atlantis park they ride lines from real park sessions and throw the game's own flips and grabs
 - 👀 They hang out in groups, and sometimes one tags along and copies your tricks
 - 🌐 Online rooms: public or private, invite codes, a server browser, and nobody has to host
@@ -41,6 +41,8 @@ Rooms run on the ReBFCM server, so nobody has to host and nothing extra gets dow
 
 ## Controls
 
+### Keyboard
+
 | Key | What it does |
 | --- | --- |
 | W A S D / arrow keys | Ride and steer |
@@ -49,6 +51,16 @@ Rooms run on the ReBFCM server, so nobody has to host and nothing extra gets dow
 | Double-tap and hold W | Nose manual |
 | E / Enter / click | Talk to people |
 | F11 or Alt+Enter | Fullscreen |
+
+### Controller
+
+| Button | What it does |
+| --- | --- |
+| Left stick / D-pad | Ride and steer |
+| A, B, X (✕, ○, □), bumpers or triggers | Jump (hold longer to pop higher) |
+| Double-tap and hold down | Manual |
+| Double-tap and hold up | Nose manual |
+| Y (△) | Talk to people |
 
 ## Credits
 
