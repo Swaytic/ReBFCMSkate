@@ -8,7 +8,7 @@ ReBFCM Skate turns the BFCM 2026 Skate game into one exe you just double-click. 
 
 ## Frozen in time
 
-The live BFCM data was frozen on December 2, 2026 to preserve it. The stats show the BFCM 2026 peak minute (Friday November 27, 17:01 UTC) and never change.
+The live BFCM data was frozen on December 2, 2026 to preserve it. The stats show the BFCM 2026 peak minute (Friday November 27, 17:01 UTC) and never change. The game doesn't track any data anymore.
 
 ## Features
 
