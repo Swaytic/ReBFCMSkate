@@ -1,3 +1,7 @@
+https://github.com/user-attachments/assets/a9aeee79-64c5-4f1f-aedd-13e8b8d49a79
+
+Want to see the full showcase? Click the YouTube link: https://www.youtube.com/watch?v=t-totiZsJFE
+
 # ReBFCM Skate
 
 A rewrite of Shopify's BFCM 2026 Skate game. Same streets, same tricks, now with a crew of AI skaters cruising around and online rooms so you can shred with your friends.
@@ -15,10 +19,6 @@ The live BFCM data was frozen on December 2, 2026 to preserve it. The stats show
 - 🛹 15 AI skaters skate around the Beach map and the Atlantis park, riding lines recorded from real players
 - 🐠 In the Atlantis park they ride lines from real park sessions and throw the game's own flips and grabs
 - 👀 They hang out in groups, and sometimes one tags along and copies your tricks
-
-https://github.com/user-attachments/assets/a9aeee79-64c5-4f1f-aedd-13e8b8d49a79
-
-
 - 🌐 Online rooms: public or private, invite codes, a server browser, and nobody has to host
 - 💾 Your progress saves to `bfcm-skate-data/save.json` next to the exe
 - 🖥️ One exe, nothing to install. F11 or Alt+Enter for fullscreen
