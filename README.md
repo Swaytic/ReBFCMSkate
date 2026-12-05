@@ -1,6 +1,6 @@
 https://github.com/user-attachments/assets/a9aeee79-64c5-4f1f-aedd-13e8b8d49a79
 
-Want to see the full showcase? Click the YouTube link: https://www.youtube.com/watch?v=t-totiZsJFE
+Want to see the showcase in 1080p 60fps? Click the YouTube link: https://www.youtube.com/watch?v=t-totiZsJFE
 
 # ReBFCM Skate
 
